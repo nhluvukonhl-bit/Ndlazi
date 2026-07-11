@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ndlazi-ai-backend
+    runtime: node
+    plan: free
+    rootDir: ndlazi-backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
