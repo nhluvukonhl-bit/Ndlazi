@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Ndlazi AI",
+    "slug": "ndlazi-ai",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0D12",
+    "android": {
+      "package": "com.ndlazi.ai",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D12"
+      },
+      "permissions": ["READ_EXTERNAL_STORAGE"]
+    }
+  }
+}
